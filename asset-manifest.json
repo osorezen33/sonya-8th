@@ -1,0 +1,31 @@
+{
+  "files": {
+    "main.css": "/sonya-8th/static/css/main.fb4629b6.css",
+    "main.js": "/sonya-8th/static/js/main.1124a1ab.js",
+    "static/js/453.7db17196.chunk.js": "/sonya-8th/static/js/453.7db17196.chunk.js",
+    "static/media/memory_3-video.mp4": "/sonya-8th/static/media/memory_3-video.cd636f36af3e755b1bb4.mp4",
+    "static/media/video_3.mp4": "/sonya-8th/static/media/video_3.905d082694970dab0ba9.mp4",
+    "static/media/video_2.mp4": "/sonya-8th/static/media/video_2.9a7604290f35a07614e8.mp4",
+    "static/media/video_1.MP4": "/sonya-8th/static/media/video_1.64f50993a81639555360.MP4",
+    "static/media/meeting-photo_2.png": "/sonya-8th/static/media/meeting-photo_2.a98e9acbae84f356d285.png",
+    "static/media/photo_4.jpg": "/sonya-8th/static/media/photo_4.a30c1cb58a0646094ac1.jpg",
+    "static/media/photo_2.jpg": "/sonya-8th/static/media/photo_2.8b4124120cff82555ab8.jpg",
+    "static/media/photo_3.jpg": "/sonya-8th/static/media/photo_3.cff4587669bf7969636e.jpg",
+    "static/media/photo_5.jpg": "/sonya-8th/static/media/photo_5.213d73113b3faa454239.jpg",
+    "static/media/photo_1.jpg": "/sonya-8th/static/media/photo_1.450c78f3327e931d1672.jpg",
+    "static/media/memory_3.jpg": "/sonya-8th/static/media/memory_3.5e4b2ea2dc9e8dbe92b6.jpg",
+    "static/media/meeting-photo_1.png": "/sonya-8th/static/media/meeting-photo_1.2ca52ca2afec05fdccbf.png",
+    "static/media/photo_6.jpg": "/sonya-8th/static/media/photo_6.9671c12308bc9073c2e0.jpg",
+    "static/media/memory_2.jpg": "/sonya-8th/static/media/memory_2.d54c5f81afbae27276b0.jpg",
+    "static/media/memory_1.jpg": "/sonya-8th/static/media/memory_1.70d7496eba03d8cf755f.jpg",
+    "index.html": "/sonya-8th/index.html",
+    "static/media/heart.svg": "/sonya-8th/static/media/heart.6f40db05a1924f2b20f7f8f90352d4cf.svg",
+    "main.fb4629b6.css.map": "/sonya-8th/static/css/main.fb4629b6.css.map",
+    "main.1124a1ab.js.map": "/sonya-8th/static/js/main.1124a1ab.js.map",
+    "453.7db17196.chunk.js.map": "/sonya-8th/static/js/453.7db17196.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fb4629b6.css",
+    "static/js/main.1124a1ab.js"
+  ]
+}
