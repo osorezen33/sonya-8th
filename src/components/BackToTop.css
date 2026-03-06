@@ -1,0 +1,35 @@
+.back-to-top {
+  position: fixed;
+  bottom: 40px;
+  right: 40px;
+  background: white;
+  color: #e5b4b4; /* розовая стрелка цвет */
+  border: none;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  opacity: 0;
+  cursor: pointer;
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.2s ease;
+  z-index: 200;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.back-to-top:hover {
+  transform: scale(1.1);
+  background: #f8f8f8;
+}
+
+.back-to-top svg {
+  width: 16px;
+  height: 16px;
+}
+
+.back-to-top.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
